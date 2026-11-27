@@ -47,6 +47,7 @@ function nextQuestion() {
     return;
   }
 
+  answered = false;
   feedbackEl.textContent = "";
   nextBtn.disabled = true;
   currentAnimal = remaining.pop();
