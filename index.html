@@ -2,24 +2,23 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Quiz – Classification des animaux</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <main class="quiz-container" aria-labelledby="quiz-title">
+    <h1 id="quiz-title">Classification des animaux 🐾</h1>
+    <p class="instructions">Choisis le groupe zoologique de chaque animal. Les groupes proposés correspondent à différents niveaux de classification.</p>
 
-<div class="quiz-container">
-  <h1>Classification des animaux 🐾</h1>
+    <div id="animal" aria-live="polite" aria-atomic="true"></div>
+    <div id="choices" role="group" aria-label="Groupes zoologiques"></div>
 
-  <div id="animal"></div>
+    <button id="nextBtn" type="button" disabled>Animal suivant</button>
 
-  <div id="choices"></div>
-
-  <button id="nextBtn" disabled>Animal suivant</button>
-
-  <div id="feedback"></div>
-  <div id="score"></div>
-</div>
-
-<script src="script.js"></script>
+    <p id="feedback" aria-live="assertive" aria-atomic="true"></p>
+    <p id="score" aria-live="polite" aria-atomic="true"></p>
+  </main>
+  <script src="script.js" defer></script>
 </body>
 </html>
